@@ -1,0 +1,309 @@
+
+/* ==========================================
+   HEALTHCARE PLUS - AI PREDICTION DESIGN
+========================================== */
+
+/* GLOBAL CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f8fc;
+    color: #172b4d;
+}
+
+/* MAIN CONTAINER */
+
+.prediction-container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+/* BACK BUTTON */
+
+.back-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #12a98e;
+    font-weight: 600;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    color: #087e6b;
+    transform: translateX(-4px);
+}
+
+/* AI HERO SECTION */
+
+.prediction-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 40px;
+    background: linear-gradient(120deg, #e7f8f5, #eef5ff);
+    border-radius: 20px;
+    margin-bottom: 35px;
+    box-shadow: 0 8px 25px rgba(23, 43, 77, 0.07);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.ai-label {
+    display: inline-block;
+    background: #d8f5ee;
+    color: #0b9c83;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero-content h1 {
+    font-size: 34px;
+    margin: 18px 0;
+    line-height: 1.3;
+}
+
+.hero-content p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* HERO IMAGE */
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 420px;
+    height: 280px;
+    object-fit: contain;
+}
+
+/* PREDICTION FORM */
+
+.prediction-form {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(23, 43, 77, 0.08);
+}
+
+.prediction-form h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.form-description {
+    color: #718096;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* FORM INPUTS */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce5ef;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    background: #fbfdff;
+    color: #172b4d;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #12b89a;
+    box-shadow: 0 0 0 3px rgba(18, 184, 154, 0.12);
+}
+
+/* PREDICT BUTTON */
+
+.predict-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #12b89a;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.predict-btn:hover {
+    background: #0b967e;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(18, 184, 154, 0.2);
+}
+
+/* HOMEPAGE AI PREDICTION CARD */
+
+.ai-prediction-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 18px;
+    border: 1px solid #edf0f5;
+    box-shadow: 0 5px 20px rgba(23, 43, 77, 0.08);
+    transition: 0.3s;
+}
+
+.ai-prediction-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(23, 43, 77, 0.13);
+    border-color: #b9eadf;
+}
+
+.ai-prediction-card img {
+    width: 220px;
+    height: 170px;
+    object-fit: contain;
+}
+
+.ai-card-content {
+    flex: 1;
+}
+
+.ai-card-content h2 {
+    color: #172b4d;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.ai-card-content p {
+    color: #718096;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+/* EXPLORE BUTTON */
+
+.ai-btn {
+    display: inline-block;
+    background: #12b89a;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.ai-btn:hover {
+    background: #087e6b;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(18, 184, 154, 0.2);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .prediction-container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .prediction-hero {
+        flex-direction: column;
+        padding: 25px;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .hero-image img {
+        height: 220px;
+    }
+
+    .prediction-form {
+        padding: 22px;
+    }
+
+    .ai-prediction-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ai-prediction-card img {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .ai-card-content h2 {
+        font-size: 20px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 450px) {
+
+    .hero-content h1 {
+        font-size: 23px;
+    }
+
+    .prediction-form {
+        padding: 18px;
+    }
+
+    .prediction-form h2 {
+        font-size: 21px;
+    }
+
+    .ai-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* REDUCE ANIMATIONS FOR ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
